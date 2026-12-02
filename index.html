@@ -4,187 +4,188 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title></title>
+<title>Sana Özel Bir Gül 🌹</title>
 
 <style>
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  width: 100%;
-  height: 100vh;
-  overflow: hidden;
-  background: radial-gradient(ellipse at 50% 65%, #292047, #111329 50%, #030611);
-  font-family: Georgia, serif;
-  color: white;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Georgia, serif;
+    background: radial-gradient(ellipse at center, #292047, #111329 55%, #030611);
+    color: white;
 }
 
 .scene {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
 }
 
-/* Yıldızlar */
+/* Yıldızlı arka plan */
 
 .stars {
-  position: absolute;
-  inset: 0;
-  background-image:
-    radial-gradient(2px 2px at 10% 20%, white, transparent),
-    radial-gradient(2px 2px at 80% 15%, white, transparent),
-    radial-gradient(2px 2px at 40% 40%, #ffd8ed, transparent),
-    radial-gradient(2px 2px at 65% 30%, white, transparent),
-    radial-gradient(2px 2px at 90% 65%, white, transparent),
-    radial-gradient(2px 2px at 20% 75%, white, transparent);
-  background-size: 220px 220px;
-  animation: stars 30s linear infinite;
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(2px 2px at 10% 20%, white, transparent),
+        radial-gradient(2px 2px at 80% 15%, white, transparent),
+        radial-gradient(2px 2px at 40% 40%, #ffd8ed, transparent),
+        radial-gradient(2px 2px at 65% 30%, white, transparent),
+        radial-gradient(2px 2px at 90% 65%, white, transparent),
+        radial-gradient(2px 2px at 20% 75%, white, transparent);
+    background-size: 220px 220px;
+    animation: stars 30s linear infinite;
 }
 
 @keyframes stars {
-  to { background-position: 220px 220px; }
+    to { background-position: 220px 220px; }
 }
 
 /* Ay */
 
 .moon {
-  position: absolute;
-  top: 9%;
-  right: 13%;
-  width: 85px;
-  height: 85px;
-  border-radius: 50%;
-  background: #fff0cb;
-  box-shadow: 0 0 35px #ffe5ae, 0 0 90px #ffe5ae66;
+    position: absolute;
+    top: 9%;
+    right: 13%;
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: #fff0cb;
+    box-shadow: 0 0 35px #ffe5ae, 0 0 90px #ffe5ae66;
 }
 
 /* Başlık */
 
 .heading {
-  position: absolute;
-  top: 8%;
-  width: 100%;
-  text-align: center;
-  padding: 0 12px;
-  opacity: 0;
-  animation: fade 2s 1s forwards;
+    position: absolute;
+    top: 7%;
+    width: 100%;
+    text-align: center;
+    padding: 0 12px;
+    opacity: 0;
+    animation: fade 1s .2s forwards;
+    z-index: 5;
 }
 
 .heading h1 {
-  color: #ffd8e8;
-  font-size: clamp(25px, 5vw, 43px);
-  font-weight: normal;
-  text-shadow: 0 0 25px #ff4e9b;
+    color: #ffd8e8;
+    font-size: clamp(25px, 5vw, 43px);
+    font-weight: normal;
+    text-shadow: 0 0 25px #ff4e9b;
 }
 
 .heading p {
-  margin-top: 12px;
-  font-size: 12px;
-  letter-spacing: 4px;
-  color: #d5c5e7;
+    margin-top: 12px;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #d5c5e7;
 }
 
-/* Bahçe */
+/* Bahçe: tam ekran ortası */
 
 .garden {
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 300px;
-  height: 490px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 490px;
+    transform: translate(-50%, -50%);
 }
 
 /* Gövde */
 
 .stem {
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  width: 8px;
-  height: 0;
-  transform: translateX(-50%);
-  border-radius: 20px;
-  background: linear-gradient(to top, #17462b, #85dc83);
-  box-shadow: 0 0 15px #62d981;
-  animation: grow 4s 1s ease-out forwards;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 8px;
+    height: 0;
+    transform: translateX(-50%);
+    border-radius: 20px;
+    background: linear-gradient(to top, #17462b, #85dc83);
+    box-shadow: 0 0 15px #62d981;
+    animation: grow 1.5s .4s ease-out forwards;
 }
 
 @keyframes grow {
-  to { height: 285px; }
+    to { height: 285px; }
 }
 
 /* Yapraklar */
 
 .leaf {
-  position: absolute;
-  width: 105px;
-  height: 48px;
-  bottom: 125px;
-  opacity: 0;
-  background: linear-gradient(135deg, #a7f59a, #25804a);
-  border-radius: 100% 0 100% 0;
-  box-shadow: 0 0 18px #55d17b66;
+    position: absolute;
+    width: 105px;
+    height: 48px;
+    bottom: 125px;
+    opacity: 0;
+    background: linear-gradient(135deg, #a7f59a, #25804a);
+    border-radius: 100% 0 100% 0;
+    box-shadow: 0 0 18px #55d17b66;
 }
 
 .leaf.left {
-  left: 20px;
-  transform: rotate(0deg) scale(0);
-  transform-origin: right bottom;
-  animation: leftLeaf 2s 3.5s forwards;
+    left: 20px;
+    transform: rotate(0deg) scale(0);
+    transform-origin: right bottom;
+    animation: leftLeaf 1s 1s forwards;
 }
 
 .leaf.right {
-  right: 20px;
-  bottom: 180px;
-  transform: rotate(0deg) scale(0);
-  transform-origin: left bottom;
-  animation: rightLeaf 2s 4s forwards;
+    right: 20px;
+    bottom: 180px;
+    transform: rotate(0deg) scale(0);
+    transform-origin: left bottom;
+    animation: rightLeaf 1s 1.2s forwards;
 }
 
 @keyframes leftLeaf {
-  to { opacity: 1; transform: rotate(-30deg) scale(1); }
+    to { opacity: 1; transform: rotate(-30deg) scale(1); }
 }
 
 @keyframes rightLeaf {
-  to { opacity: 1; transform: rotate(30deg) scale(1); }
+    to { opacity: 1; transform: rotate(30deg) scale(1); }
 }
 
-/* Gülün tamamı */
+/* Gül */
 
 .rose {
-  position: absolute;
-  bottom: 270px;
-  left: 50%;
-  width: 190px;
-  height: 190px;
-  transform: translateX(-50%) scale(0);
-  animation: openRose 3s 5s cubic-bezier(.2,.8,.2,1) forwards;
-  filter: drop-shadow(0 0 22px #ff5c9c99);
+    position: absolute;
+    bottom: 270px;
+    left: 50%;
+    width: 190px;
+    height: 190px;
+    transform: translateX(-50%) scale(0);
+    animation: openRose 1.8s .8s cubic-bezier(.2,.8,.2,1) forwards;
+    filter: drop-shadow(0 0 22px #ff5c9c99);
 }
 
 @keyframes openRose {
-  0% { transform: translateX(-50%) scale(0); }
-  70% { transform: translateX(-50%) scale(1.18); }
-  100% { transform: translateX(-50%) scale(1); }
+    0% { transform: translateX(-50%) scale(0); }
+    70% { transform: translateX(-50%) scale(1.18); }
+    100% { transform: translateX(-50%) scale(1); }
 }
 
 /* Dış yapraklar */
 
 .petal {
-  position: absolute;
-  width: 88px;
-  height: 115px;
-  left: 51px;
-  top: 8px;
-  border-radius: 50% 50% 42% 42%;
-  transform-origin: 50% 90%;
-  background: linear-gradient(140deg, #ffc5df, #fa4b99 60%, #a90e54);
-  box-shadow: inset -7px -8px 15px #9b124a66;
+    position: absolute;
+    width: 88px;
+    height: 115px;
+    left: 51px;
+    top: 8px;
+    border-radius: 50% 50% 42% 42%;
+    transform-origin: 50% 90%;
+    background: linear-gradient(140deg, #ffc5df, #fa4b99 60%, #a90e54);
+    box-shadow: inset -7px -8px 15px #9b124a66;
 }
 
 .petal:nth-child(1) { transform: rotate(0deg) translateY(-17px); }
@@ -197,14 +198,14 @@ body {
 /* İç yapraklar */
 
 .inner {
-  position: absolute;
-  width: 70px;
-  height: 90px;
-  left: 60px;
-  top: 44px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #ffc0dd, #ec367f 75%);
-  box-shadow: inset -5px -6px 12px #9b124a66;
+    position: absolute;
+    width: 70px;
+    height: 90px;
+    left: 60px;
+    top: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffc0dd, #ec367f 75%);
+    box-shadow: inset -5px -6px 12px #9b124a66;
 }
 
 .inner.one { transform: rotate(0deg); }
@@ -212,178 +213,250 @@ body {
 .inner.three { transform: rotate(180deg); }
 .inner.four { transform: rotate(270deg); }
 
-/* Gülün merkezi */
-
 .rose-center {
-  position: absolute;
-  left: 76px;
-  top: 75px;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #fff1aa, #e68b35);
-  box-shadow: 0 0 25px #ffcf75;
-  z-index: 3;
+    position: absolute;
+    left: 76px;
+    top: 75px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff1aa, #e68b35);
+    box-shadow: 0 0 25px #ffcf75;
+    z-index: 3;
 }
 
 /* Zemin ışığı */
 
 .ground {
-  position: absolute;
-  bottom: -10px;
-  left: 50%;
-  width: 350px;
-  height: 45px;
-  transform: translateX(-50%);
-  border-radius: 50%;
-  background: #58e69c;
-  filter: blur(35px);
-  opacity: .4;
+    position: absolute;
+    bottom: 12%;
+    left: 50%;
+    width: 350px;
+    height: 45px;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: #58e69c;
+    filter: blur(35px);
+    opacity: .4;
 }
 
 /* Ateş böcekleri */
 
 .firefly {
-  position: absolute;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #fff1a6;
-  box-shadow: 0 0 14px 4px #ffe8a4;
-  animation: float 5s ease-in-out infinite alternate;
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #fff1a6;
+    box-shadow: 0 0 14px 4px #ffe8a4;
+    animation: float 5s ease-in-out infinite alternate;
 }
 
 @keyframes float {
-  from { transform: translateY(0); opacity: .2; }
-  to { transform: translateY(-90px); opacity: 1; }
+    from { transform: translateY(0); opacity: .2; }
+    to { transform: translateY(-90px); opacity: 1; }
 }
 
 /* Mesaj */
 
 .footer {
-  position: absolute;
-  bottom: 7%;
-  width: 100%;
-  text-align: center;
-  padding: 0 12px;
-  opacity: 0;
-  animation: fade 2s 8s forwards;
+    position: absolute;
+    bottom: 7%;
+    width: 100%;
+    text-align: center;
+    padding: 0 12px;
+    opacity: 0;
+    animation: fade 1.5s 2.5s forwards;
+    z-index: 5;
 }
 
 .footer h2 {
-  color: #ffd7e7;
-  font-size: clamp(19px, 4vw, 30px);
-  font-weight: normal;
-  text-shadow: 0 0 20px #ff4e9b;
+    color: #ffd7e7;
+    font-size: clamp(19px, 4vw, 30px);
+    font-weight: normal;
+    text-shadow: 0 0 20px #ff4e9b;
 }
 
 .footer p {
-  color: #d5c5e7;
-  margin-top: 12px;
-  font-size: 14px;
+    color: #d5c5e7;
+    margin-top: 12px;
+    font-size: 14px;
 }
 
 @keyframes fade {
-  to { opacity: 1; }
+    to { opacity: 1; }
 }
 
-/* Buton */
+/* Piksel efekti */
+
+.pixel-cover {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(22, 1fr);
+    grid-template-rows: repeat(30, 1fr);
+    z-index: 20;
+    pointer-events: none;
+}
+
+.pixel {
+    background: #111329;
+    box-shadow: 0 0 4px #ff83b9;
+    animation: pixelOut .8s steps(1) forwards;
+}
+
+@keyframes pixelOut {
+    0% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0);
+        visibility: hidden;
+    }
+}
+
+/* Tekrar izle */
 
 .replay {
-  position: absolute;
-  bottom: 18px;
-  right: 18px;
-  padding: 11px 17px;
-  border: 1px solid #ffb9d8;
-  border-radius: 30px;
-  background: #ffffff12;
-  color: white;
-  font-size: 13px;
-  cursor: pointer;
+    position: absolute;
+    bottom: 18px;
+    right: 18px;
+    padding: 11px 17px;
+    border: 1px solid #ffb9d8;
+    border-radius: 30px;
+    background: #ffffff12;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+    z-index: 30;
+}
+
+.replay:hover {
+    background: #ff5b9b44;
 }
 
 @media(max-height: 650px) {
-  .garden {
-    transform: translateX(-50%) scale(.72);
-    transform-origin: bottom center;
-  }
-  .heading { top: 3%; }
-  .footer { bottom: 3%; }
+    .garden {
+        transform: translate(-50%, -50%) scale(.75);
+    }
+    .heading { top: 3%; }
+    .footer { bottom: 2%; }
 }
 </style>
 </head>
 
 <body>
+
 <div class="scene" id="scene">
 
-  <div class="stars"></div>
-  <div class="moon"></div>
+    <div class="stars"></div>
+    <div class="moon"></div>
 
-  <div class="heading">
-    <h1>Bir Gül, Bir Güzellik 🌹</h1>
-    <p>GECENİN EN GÜZEL HEDİYESİ</p>
-  </div>
-
-  <div class="ground"></div>
-
-  <div class="garden">
-    <div class="stem"></div>
-    <div class="leaf left"></div>
-    <div class="leaf right"></div>
-
-    <div class="rose">
-      <div class="petal"></div>
-      <div class="petal"></div>
-      <div class="petal"></div>
-      <div class="petal"></div>
-      <div class="petal"></div>
-      <div class="petal"></div>
-
-      <div class="inner one"></div>
-      <div class="inner two"></div>
-      <div class="inner three"></div>
-      <div class="inner four"></div>
-      <div class="rose-center"></div>
+    <div class="heading">
+        <h1>Bir Gül, Bir Güzellik 🌹</h1>
+        <p>GECENİN EN GÜZEL HEDİYESİ</p>
     </div>
-  </div>
 
-  <div class="footer">
-    <h2>Senin için açtı bu güzel gül 🌸</h2>
-    <p>Çünkü bazı güzellikler kelimelerle anlatılmaz...</p>
-  </div>
+    <div class="ground"></div>
 
-  <button class="replay" onclick="replay()">↻ Tekrar izle</button>
+    <div class="garden">
+
+        <div class="stem"></div>
+        <div class="leaf left"></div>
+        <div class="leaf right"></div>
+
+        <div class="rose">
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+
+            <div class="inner one"></div>
+            <div class="inner two"></div>
+            <div class="inner three"></div>
+            <div class="inner four"></div>
+            <div class="rose-center"></div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <h2>Senin için açtı bu güzel gül 🌸</h2>
+        <p>Çünkü bazı güzellikler kelimelerle anlatılmaz...</p>
+    </div>
+
+    <button class="replay" onclick="replay()">↻ Tekrar izle</button>
 
 </div>
 
 <script>
+
 const scene = document.getElementById("scene");
 
-for (let i = 0; i < 45; i++) {
-  const light = document.createElement("div");
-  light.className = "firefly";
-  light.style.left = Math.random() * 100 + "%";
-  light.style.top = Math.random() * 100 + "%";
-  light.style.animationDelay = Math.random() * 5 + "s";
-  light.style.animationDuration = (3 + Math.random() * 5) + "s";
-  scene.appendChild(light);
+function createPixels() {
+    const old = document.querySelector(".pixel-cover");
+    if (old) old.remove();
+
+    const cover = document.createElement("div");
+    cover.className = "pixel-cover";
+
+    for (let i = 0; i < 660; i++) {
+        const pixel = document.createElement("div");
+        pixel.className = "pixel";
+        pixel.style.animationDelay = (Math.random() * 1.2) + "s";
+        cover.appendChild(pixel);
+    }
+
+    scene.appendChild(cover);
 }
+
+/* Işıklar */
+
+function createLights() {
+    document.querySelectorAll(".firefly").forEach(x => x.remove());
+
+    for (let i = 0; i < 45; i++) {
+        const light = document.createElement("div");
+        light.className = "firefly";
+        light.style.left = Math.random() * 100 + "%";
+        light.style.top = Math.random() * 100 + "%";
+        light.style.animationDelay = Math.random() * 5 + "s";
+        light.style.animationDuration = (3 + Math.random() * 5) + "s";
+        scene.appendChild(light);
+    }
+}
+
+/* Tekrar oynat */
 
 function replay() {
-  const old = document.getElementById("replay-style");
-  if (old) old.remove();
+    const oldStyle = document.getElementById("restart-style");
+    if (oldStyle) oldStyle.remove();
 
-  const style = document.createElement("style");
-  style.id = "replay-style";
-  style.textContent = `
-    .stem { animation: grow 4s 1s ease-out forwards !important; }
-    .leaf.left { animation: leftLeaf 2s 3.5s forwards !important; }
-    .leaf.right { animation: rightLeaf 2s 4s forwards !important; }
-    .rose { animation: openRose 3s 5s forwards !important; }
-    .footer { animation: fade 2s 8s forwards !important; }
-  `;
-  document.head.appendChild(style);
+    const style = document.createElement("style");
+    style.id = "restart-style";
+
+    style.textContent = `
+        .stem { animation: grow 1.5s .4s forwards !important; }
+        .leaf.left { animation: leftLeaf 1s 1s forwards !important; }
+        .leaf.right { animation: rightLeaf 1s 1.2s forwards !important; }
+        .rose { animation: openRose 1.8s .8s forwards !important; }
+        .footer { animation: fade 1.5s 2.5s forwards !important; }
+    `;
+
+    document.head.appendChild(style);
+    createPixels();
 }
+
+/* İlk açılış */
+
+createPixels();
+createLights();
+
 </script>
+
 </body>
 </html>
